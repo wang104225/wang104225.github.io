@@ -44,7 +44,7 @@ For more information, please visit our research group at BUPT.
 # 🔥 News
 - *2026.12*: &nbsp;🎉🎉 We are delighted to announce that our project has won the Gold Medal at the 12th International Exhibition of Inventions!
 - *2026.12*: &nbsp;🎉🎉 We are delighted to announce that our project, “High-Reliability Integrated Communication Technologies and Applications for Power Distribution and Utilization,” has won the First Prize of the Invention and Entrepreneurship Award (Project Category) presented by the China Association of Inventions.
-- *2026.11*: &nbsp;🎉🎉 I am co-chairing the 2nd Workshop on "HRLLC in 6G": Hyper-Reliable and Low-Latency Communications Emerging Technologies and Applications (HRLLC in 6G) at IEEE ICCCN 2027. We welcome paper submissions by March 7, 2027. See you in Rome, Italy!
+- *2026.11*: &nbsp;🎉🎉 I am co-chairing the 2nd Workshop on [HRLLC in 6G]([https://www.bupt.edu.cn/info/1070/83435.htm](https://icccn.org/ICCCN27/workshop/list-of-workshops/index.html)) at IEEE ICCCN 2027. We welcome paper submissions by March 7, 2027. See you in Rome, Italy!
 - *2026.11*: &nbsp;🎉🎉 One co-authored paper has been published by the Information Fusion. Thanks Dr. Jiacheng!
 - *2026.10*: &nbsp;🎉🎉 One co-authored paper has been published by the IEEE Transactions on Network and Service Management.
 - *2026.10*: &nbsp;🎉🎉 One co-authored paper has been published by the IEEE Transactions on Networking. Thanks Dr. Guanlei!
