@@ -42,6 +42,11 @@ For more information, please visit our research group at BUPT.
 
 
 # 🔥 News
+- *2026.12*: &nbsp;🎉🎉 We are delighted to announce that our project has won the Gold Medal at the 12th International Exhibition of Inventions!
+- *2026.12*: &nbsp;🎉🎉 We are delighted to announce that our project, “High-Reliability Integrated Communication Technologies and Applications for Power Distribution and Utilization,” has won the First Prize of the Invention and Entrepreneurship Award (Project Category) presented by the China Association of Inventions.
+- *2026.11*: &nbsp;🎉🎉 One co-authored paper has been published by the Information Fusion. Thanks Dr. Jiacheng!
+- *2026.10*: &nbsp;🎉🎉 One co-authored paper has been published by the IEEE Transactions on Network and Service Management.
+- *2026.10*: &nbsp;🎉🎉 One co-authored paper has been published by the IEEE Transactions on Networking. Thanks Dr. Guanlei!
 - *2026.08*: &nbsp;🎉🎉 Thrilled to see our team's project, "High-Reliability Integrated Communication Technologies and Applications for Power Distribution and Utilization,'' showcased at the 12th International Exhibition of Inventions!
 - *2026.08*: &nbsp;🎉🎉 One first-author paper has been accepted by the IEEE Transactions on Vehicular Technology.
 - *2026.08*: &nbsp;🎉🎉 One paper as the corresponding author has been accepted by the IEEE Transactions on Communications. Thanks Dr. Jian!
